@@ -1,0 +1,18 @@
+# Core dashboard framework
+panel
+hvplot
+holoviews
+bokeh
+
+# Data processing
+pandas
+numpy
+
+# Configuration
+python-dotenv
+
+# UI components
+tabulator
+
+# Data source (optional - only for notebook exploration)
+ucimlrepo
